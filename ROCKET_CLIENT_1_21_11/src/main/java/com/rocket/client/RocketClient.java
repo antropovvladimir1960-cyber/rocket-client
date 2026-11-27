@@ -15,7 +15,7 @@ public final class RocketClient implements ClientModInitializer {
     public void onInitializeClient() {
         RocketConfig.load();
         KeyMapping.Category category = KeyMapping.Category.register(
-            ResourceLocation.fromNamespaceAndPath("rocket", "main")
+            Identifier.fromNamespaceAndPath("rocket", "main")
         );
         openGui = KeyBindingHelper.registerKeyBinding(new KeyMapping(
             "key.rocket.open_gui",
