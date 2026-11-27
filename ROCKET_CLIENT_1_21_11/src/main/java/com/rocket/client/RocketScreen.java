@@ -46,7 +46,7 @@ public final class RocketScreen extends Screen {
 
     @Override
     public void render(GuiGraphics g, int mouseX, int mouseY, float partialTick) {
-        renderBackground(g, mouseX, mouseY, partialTick);
+        
 
         int w = Math.min(940, width - 32);
         int h = Math.min(570, height - 32);
